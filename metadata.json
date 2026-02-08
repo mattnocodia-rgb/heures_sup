@@ -1,0 +1,5 @@
+{
+  "name": "Heures sup'",
+  "description": "Un journal d'heures supplémentaires à vocation juridique avec intégrité cryptographique (chaîne de hachage) et export PDF pour preuve judiciaire.",
+  "requestFramePermissions": []
+}
